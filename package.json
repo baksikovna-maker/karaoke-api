@@ -1,0 +1,24 @@
+{
+  "name": "karaoke-app",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "node server.js",
+    "app": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^41.2.1",
+    "electron-builder": "latest"
+  },
+  "build": {
+    "appId": "karaoke.app",
+    "productName": "Karaoke App",
+    "win": {
+      "target": "nsis"
+    }
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
